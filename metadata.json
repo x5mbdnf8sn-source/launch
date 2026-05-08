@@ -1,0 +1,6 @@
+{
+  "name": "NJ Strike Simulation",
+  "description": "A tactical command console simulator for calculating coordinates and visualizing trajectory paths in the New Jersey area.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
